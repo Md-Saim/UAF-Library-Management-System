@@ -21,7 +21,7 @@ You can download the compiled applications directly from the [GitHub Releases](h
 
 [![Download for Desktop](https://img.shields.io/badge/Download-Desktop%20(Windows%20x64)-005A36?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Md-Saim/UAF-Library-Management-System/releases/download/v1.0.0/UAFLibraryManager.exe)
 &nbsp;&nbsp;&nbsp;&nbsp;
-[![Download for Mobile](https://img.shields.io/badge/Download-Mobile%20(Android%20APK)-0D7377?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Md-Saim/UAF-Library-Management-System/releases/download/v1.0.0/UafLibraryv1.0.0.apk)
+[![Download for Mobile](https://img.shields.io/badge/Download-Mobile%20(Android%20APK)-0D7377?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Md-Saim/UAF-Library-Management-System/releases/download/v1.1.0/UafLibraryv1.1.0.apk)
 
 </div>
 
@@ -100,7 +100,7 @@ graph TD
 * **Single-Instance IPC Daemon**: Uses `QLocalServer` / `QLocalSocket` to prevent multiple conflicting database instances. Launching a secondary instance automatically brings the existing primary window to the foreground.
 * **Cross-Platform Pairing**: Dynamically renders an in-app QR code pointing directly to the mobile APK release for effortless field deployment.
 
-### 2. Android Mobile Companion (`UafLibraryv1.0.0.apk`)
+### 2. Android Mobile Companion (`UafLibraryv1.1.0.apk`)
 * **Technology**: Flutter framework with Dart native Ahead-of-Time (AOT) compilation.
 * **Design Philosophy**: Minimalist institutional aesthetic with tailored 6–8px subtle corner radii, clean typography, and a scale-and-fade university crest splash screen.
 * **Offline-First Storage**: Powered by local SQLite caching. Library staff and students can search the entire catalogue and review availability even without an active internet connection.
@@ -123,7 +123,7 @@ graph TD
 3. Double-click **`UAFLibraryManager.exe`** to launch. No Python runtime or external dependencies required.
 
 ### Android Mobile
-1. Download [`UafLibraryv1.0.0.apk`](https://github.com/Md-Saim/UAF-Library-Management-System/releases/download/v1.0.0/UafLibraryv1.0.0.apk).
+1. Download [`UafLibraryv1.1.0.apk`](https://github.com/Md-Saim/UAF-Library-Management-System/releases/download/v1.1.0/UafLibraryv1.1.0.apk).
 2. Tap the downloaded APK on your Android device.
 3. If prompted, allow **Install from Unknown Sources** for your browser or file manager.
 4. Launch **UAF Library** and begin exploring the catalog.
